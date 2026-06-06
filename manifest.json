@@ -1,0 +1,17 @@
+{
+  "short_name": "Calending",
+  "name": "Calending - Berry Calendar",
+  "icons": [
+    {
+      "src": "./assets/berryto.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "background_color": "#2a1a1d",
+  "theme_color": "#e8334a",
+  "display": "standalone",
+  "orientation": "portrait"
+}
